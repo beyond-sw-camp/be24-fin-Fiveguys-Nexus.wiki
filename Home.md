@@ -6,7 +6,7 @@
 * [[02. 시스템 아키텍처]]
 * [[03. Spring Batch]]
 * [[04. 코딩 컨벤션]]
-* [[05. Sprig Security]]
+* [[05. Spring Security]]
 * [[06. Kafka 이벤트 구조 및 MSA 활용]]
 * [[07. Redis 사전 집계]]
 * [[08. 토스페이먼츠 BillingKey 발급]]
